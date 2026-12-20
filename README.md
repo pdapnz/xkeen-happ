@@ -1,5 +1,7 @@
 # XKeen Happ
 
+Форк [O1ezhan/xkeen-happ](https://github.com/O1ezhan/xkeen-happ). Сборки и обновления панели публикуются в [pdapnz/xkeen-happ](https://github.com/pdapnz/xkeen-happ/releases).
+
 Панель для роутеров **Keenetic** и **Netcraze**, которая превращает роутер в VPN-клиент для всего дома. Вставляете ссылку на подписку своего VPN-сервиса — роутер сам настраивает [XKeen](https://github.com/jameszeroX/XKeen) и Xray, выбирает самый быстрый сервер и следит, чтобы VPN работал. Приложения на телефонах, телевизорах и приставках не нужны.
 
 <p>
@@ -19,21 +21,21 @@
 
 ```sh
 # wget — работает сразу после установки Entware
-wget -O - https://github.com/O1ezhan/xkeen-happ/releases/latest/download/install.sh | sh -s -- --sub "ВАША_ССЫЛКА_НА_ПОДПИСКУ"
+wget -O - https://github.com/pdapnz/xkeen-happ/releases/latest/download/install.sh | sh -s -- --sub "ВАША_ССЫЛКА_НА_ПОДПИСКУ"
 
 # curl — если curl уже установлен
-curl -fsSL https://github.com/O1ezhan/xkeen-happ/releases/latest/download/install.sh | sh -s -- --sub "ВАША_ССЫЛКА_НА_ПОДПИСКУ"
+curl -fsSL https://github.com/pdapnz/xkeen-happ/releases/latest/download/install.sh | sh -s -- --sub "ВАША_ССЫЛКА_НА_ПОДПИСКУ"
 ```
 
 Всё остальное установщик сделает сам. В конце он покажет адрес панели — обычно `http://192.168.1.1:8099`.
 
-Не хотите набирать команды? Скачайте из [последнего релиза](https://github.com/O1ezhan/xkeen-happ/releases/latest) `deploy-windows.bat` (Windows 10/11) или `deploy-unix.sh` (macOS, Linux) и запустите — спросит IP роутера и пароль, остальное сделает сам.
+Не хотите набирать команды? Скачайте из [последнего релиза](https://github.com/pdapnz/xkeen-happ/releases/latest) `deploy-windows.bat` (Windows 10/11) или `deploy-unix.sh` (macOS, Linux) и запустите — спросит IP роутера и пароль, остальное сделает сам.
 
 ### Если Entware нет — флешкой
 
 Архив для флешки — это «стартовый пакет»: в нём уже есть Entware, XKeen, Xray и базы сайтов, поэтому роутеру не нужен доступ к репозиторию Entware и GitHub (без VPN они открываются не у всех). Интернет нужен только чтобы скачать подписку.
 
-1. Узнайте процессор роутера по таблице ниже и скачайте из [релиза](https://github.com/O1ezhan/xkeen-happ/releases/latest) файл `aarch64-installer.tar.gz`, `mipsel-installer.tar.gz` или `mips-installer.tar.gz`.
+1. Узнайте процессор роутера по таблице ниже и скачайте из [релиза](https://github.com/pdapnz/xkeen-happ/releases/latest) файл `aarch64-installer.tar.gz`, `mipsel-installer.tar.gz` или `mips-installer.tar.gz`.
 2. Отформатируйте флешку в **EXT4** (на компьютере или в роутере: «Приложения» → «Диски и принтеры»).
 3. Создайте на флешке папку `install` и положите туда скачанный файл.
 4. Вставьте флешку в роутер: «Управление» → «OPKG» → выберите флешку → «Сохранить».
